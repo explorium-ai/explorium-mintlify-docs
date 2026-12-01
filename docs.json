@@ -1181,6 +1181,30 @@
     {
       "source": "/v2/businesses/enrichments/website_traffic_job",
       "destination": "/v2/businesses/enrichments/overview"
+    },
+    {
+      "source": "/reference/professional_profile_contact_bulk_enrich",
+      "destination": "/reference/prospects/enrichments/bulk/professional_profile_contact_bulk_enrich"
+    },
+    {
+      "source": "/reference/prospects_contacts_information_bulk_enrich",
+      "destination": "/reference/prospects/enrichments/bulk/prospects_contacts_information_bulk_enrich"
+    },
+    {
+      "source": "/reference/individuals_social_media_bulk_enrich",
+      "destination": "/reference/prospects/enrichments/bulk/individuals_social_media_bulk_enrich"
+    },
+    {
+      "source": "/reference/match_prospects",
+      "destination": "/reference/prospects/match_prospects"
+    },
+    {
+      "source": "/reference/bulk_prospects_enrichments",
+      "destination": "/reference/prospects/enrichments/bulk/bulk_prospects_enrichments"
+    },
+    {
+      "source": "/v2/businesses/match",
+      "destination": "/v2/businesses/match_businesses"
     }
   ],
   "integrations": {
